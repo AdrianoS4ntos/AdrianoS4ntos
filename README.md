@@ -13,12 +13,15 @@
 <h2>▌ SOBRE MIM</h2>
 
 <p>
-Estudante de <strong>Ciência da Computação</strong>, com foco em desenvolvimento backend e interesse em Python, APIs, SQL, RPA, Cloud e Dados.
+Estudante de <strong>Ciência da Computação</strong> e desenvolvedor com foco em <strong>backend, APIs e automação</strong>.
+Construo sistemas completos, do banco de dados ao deploy: APIs em <strong>Python (FastAPI)</strong> e <strong>Node.js/TypeScript</strong>,
+interfaces em <strong>React</strong>, integrações via <strong>webhooks</strong> e fluxos automatizados com <strong>n8n</strong> e <strong>RPA</strong>.
 </p>
 
 <p>
-Atualmente desenvolvendo projetos para colocar meus conhecimentos em prática,
-aprimorar minhas habilidades e evoluir continuamente na área de tecnologia.
+No dia a dia também cuido da infraestrutura: containers com <strong>Docker</strong> (Compose e Swarm), deploy em <strong>VPS Linux</strong>
+com <strong>Portainer</strong> e <strong>Traefik</strong>, HTTPS e backups. Gosto de entender o problema
+de ponta a ponta e entregar algo que funcione em produção.
 </p>
 
 </div>
@@ -29,6 +32,8 @@ aprimorar minhas habilidades e evoluir continuamente na área de tecnologia.
 
 <h2>▌ TECH STACK</h2>
 
+<h3>Linguagens</h3>
+
 <table>
 <tr>
 <td align="center" width="160">
@@ -37,8 +42,13 @@ aprimorar minhas habilidades e evoluir continuamente na área de tecnologia.
 </td>
 
 <td align="center" width="160">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45"/><br>
-<strong>SQL</strong>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45"/><br>
+<strong>TypeScript</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/><br>
+<strong>JavaScript</strong>
 </td>
 
 <td align="center" width="160">
@@ -47,24 +57,128 @@ aprimorar minhas habilidades e evoluir continuamente na área de tecnologia.
 </td>
 
 <td align="center" width="160">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/><br>
-<strong>Git</strong>
-</td>
-
-<td align="center" width="160">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45"/><br>
-<strong>GitHub</strong>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45"/><br>
+<strong>SQL</strong>
 </td>
 </tr>
 </table>
 
 <br>
 
+<h3>Backend &amp; Dados</h3>
+
+<table>
+<tr>
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="45"/><br>
+<strong>FastAPI</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45"/><br>
+<strong>Node.js</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="45"/><br>
+<strong>Flask</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45"/><br>
+<strong>PostgreSQL</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="45"/><br>
+<strong>SQLAlchemy</strong>
+</td>
+</tr>
+</table>
+
+<br>
+
+<h3>Frontend</h3>
+
+<table>
+<tr>
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45"/><br>
+<strong>React</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="45"/><br>
+<strong>Vite</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="45"/><br>
+<strong>Tailwind</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/><br>
+<strong>HTML</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/><br>
+<strong>CSS</strong>
+</td>
+</tr>
+</table>
+
+<br>
+
+<h3>Infra, DevOps &amp; Automação</h3>
+
+<table>
+<tr>
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45"/><br>
+<strong>Docker</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45"/><br>
+<strong>Linux / VPS</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="45"/><br>
+<strong>nginx</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/n8n/n8n-original.svg" width="45"/><br>
+<strong>n8n</strong>
+</td>
+
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/><br>
+<strong>Git</strong>
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="https://img.shields.io/badge/Docker%20Swarm-0B5D35?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portainer-0B5D35?style=for-the-badge&logo=portainer&logoColor=white"/>
+<img src="https://img.shields.io/badge/Traefik-0B5D35?style=for-the-badge&logo=traefikproxy&logoColor=white"/>
+<img src="https://img.shields.io/badge/VPS-0B5D35?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare%20Tunnel-0B5D35?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-0B5D35?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20APIs-0B5D35?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Webhooks-0B5D35?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SSE%20Tempo%20Real-0B5D35?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Selenium-0B5D35?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/RPA-0B5D35?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude%20Code-0B5D35?style=for-the-badge&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power%20BI-0B5D35?style=for-the-badge&logo=powerbi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Excel-0B5D35?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/API-0B5D35?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/RPA-0B5D35?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud-0B5D35?style=for-the-badge&logo=icloud&logoColor=white"/>
 
 </div>
 
@@ -81,22 +195,20 @@ aprimorar minhas habilidades e evoluir continuamente na área de tecnologia.
 
 <td width="50%" valign="top">
 
-### 🚚 JSL Maquete 3D
+### 🛠️ Central TI
 
-Simulação interativa 3D desenvolvida para apresentar operações logísticas e indicadores reais de sustentabilidade e reciclagem da JSL, com suporte a dispositivos móveis e narração interativa.
+Central de chamados de TI em produção: as plataformas da empresa abrem chamados por API, e a equipe atende em tempo real com Kanban configurável, chat com o solicitante, formulários dinâmicos, webhooks assinados (HMAC), relatórios e suporte remoto cifrado de ponta a ponta (RustDesk).
 
 **Tecnologias**
 
-`HTML` `CSS` `JavaScript` `Three.js`
+`Python` `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker Swarm` `Traefik` `Portainer`
 
 <br>
 
-<a href="https://github.com/AdrianoS4ntos/JSL-Maquete">
-<img src="https://img.shields.io/badge/VER%20PROJETO-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/AdrianoS4ntos/central-ti-case">
+<img src="https://img.shields.io/badge/ESTUDO%20DE%20CASO-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://adrianos4ntos.github.io/JSL-Maquete/">
-<img src="https://img.shields.io/badge/DEMO%20AO%20VIVO-0B5D35?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/SISTEMA%20CORPORATIVO-0B5D35?style=for-the-badge&logoColor=white"/>
 
 </td>
 
@@ -123,7 +235,7 @@ Agente local de desenvolvimento orquestrado via WhatsApp (Baileys) que integra C
 
 ### 💼 Job API
 
-API backend desenvolvida para agregação e gerenciamento de vagas, deduplicação inteligente, paginação, cache e documentação interativa com banco de dados relacional.
+API backend para agregação e gerenciamento de vagas, com deduplicação inteligente, paginação, cache e documentação interativa sobre banco de dados relacional.
 
 **Tecnologias**
 
@@ -137,17 +249,62 @@ API backend desenvolvida para agregação e gerenciamento de vagas, deduplicaç�
 
 <td width="50%" valign="top">
 
-### 🛠️ Central TI
+### 🚚 JSL Maquete 3D
 
-Plataforma interna de gestão de chamados e suporte técnico corporativo com notificações em tempo real (SSE), painel administrativo e módulo de suporte remoto integrado com RustDesk.
+Simulação interativa 3D de uma operação de logística reversa, com circuito de coleta, modo apresentação, narrador ao vivo no celular e indicadores reais de reciclagem no Brasil.
 
 **Tecnologias**
 
-`TypeScript` `React` `Node.js` `PostgreSQL` `Docker` `RustDesk`
+`HTML` `CSS` `JavaScript` `Three.js`
 
 <br>
 
-<img src="https://img.shields.io/badge/SISTEMA%20CORPORATIVO-0B5D35?style=for-the-badge&logoColor=white"/>
+<a href="https://github.com/AdrianoS4ntos/JSL-Maquete">
+<img src="https://img.shields.io/badge/VER%20PROJETO-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://adrianos4ntos.github.io/JSL-Maquete/">
+<img src="https://img.shields.io/badge/DEMO%20AO%20VIVO-0B5D35?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### ♿ PoC Ativação Acessível
+
+Prova de conceito acadêmica de acessibilidade digital: um adaptador de interface que assume um fluxo técnico de várias etapas e mostra ao usuário uma ação simples por vez, com motor Selenium desacoplado e servidor mock local.
+
+**Tecnologias**
+
+`Python` `Flet` `Selenium` `Flask`
+
+<br>
+
+<img src="https://img.shields.io/badge/PROJETO%20PRIVADO-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎄 Sorteio de Fim de Ano
+
+Painel para TV usado no sorteio de fim de ano do RH: capa, carrossel com auto-play, visão de todos os participantes e registro de ganhadores. Roda direto no navegador, sem instalação e sem internet.
+
+**Tecnologias**
+
+`HTML` `CSS` `JavaScript`
+
+<br>
+
+<a href="https://github.com/AdrianoS4ntos/sorteio-natal-dm9">
+<img src="https://img.shields.io/badge/VER%20PROJETO-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://adrianos4ntos.github.io/sorteio-natal-dm9/">
+<img src="https://img.shields.io/badge/DEMO%20AO%20VIVO-0B5D35?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </td>
 
@@ -204,28 +361,28 @@ Plataforma interna de gestão de chamados e suporte técnico corporativo com not
 <tr>
 <td>
 
-🟢 Evoluir continuamente em desenvolvimento backend
+🟢 Evoluir como desenvolvedor backend, com foco em APIs robustas e seguras
 
 </td>
 </tr>
 <tr>
 <td>
 
-🟢 Desenvolver projetos cada vez mais completos
+🟢 Automatizar processos com n8n, RPA e integrações entre sistemas
 
 </td>
 </tr>
 <tr>
 <td>
 
-🟢 Aprofundar conhecimentos em APIs, SQL, Cloud e Dados
+🟢 Aprofundar em Cloud, DevOps e infraestrutura (Docker, VPS, CI/CD)
 
 </td>
 </tr>
 <tr>
 <td>
 
-🟢 Construir experiência prática em tecnologia
+🟢 Entregar projetos completos, do banco de dados ao deploy em produção
 
 </td>
 </tr>
