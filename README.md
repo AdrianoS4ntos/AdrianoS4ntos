@@ -396,13 +396,26 @@ Painel para TV usado no sorteio de fim de ano do RH: capa, carrossel com auto-pl
 
 <h2>▌ CONECTE-SE COMIGO</h2>
 
+<p>
+Aberto a oportunidades em <strong>desenvolvimento backend</strong>, <strong>automação</strong> e <strong>integrações</strong>,<br>
+além de colaborações em projetos. Fique à vontade para entrar em contato.
+</p>
+
 <a href="https://www.linkedin.com/in/adriano-santos-36040b261/">
 <img src="https://img.shields.io/badge/LinkedIn-0B5D35?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:adri.dev1098@gmail.com">
+<img src="https://img.shields.io/badge/adri.dev1098@gmail.com-0B5D35?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/AdrianoS4ntos">
 <img src="https://img.shields.io/badge/GitHub-0B5D35?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/📍%20Rio%20de%20Janeiro,%20Brasil-03140C?style=for-the-badge"/>
 
 </div>
 
